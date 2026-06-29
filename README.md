@@ -2,7 +2,7 @@
 
 **Stream-like cognitive parameters for plain Java apps.**
 
-CoJACK4J exposes the full set of [CoJACK](https://en.wikipedia.org/wiki/JACK_Intelligent_Agents) cognitive
+CoJACK4J exposes the full set of [CoJACK](https://aosgrp.com.au/cojack/) cognitive
 parameters and applies CoJACK's cognitive *effects* — pacing, retrieval thresholds, memory confusion,
 utility choice — to ordinary `java.util.stream` pipelines. No JACK kernel, no agent, no CatMan: it runs
 in a plain old Java `main()`.
