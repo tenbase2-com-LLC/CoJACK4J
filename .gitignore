@@ -1,0 +1,16 @@
+# Build output
+build/
+*.class
+*.jar
+
+# CoJACK runtime output
+*.datalog.out
+cojack.datalog.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# personal scratch note
+cli command.txt
